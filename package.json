@@ -1,0 +1,32 @@
+{
+  "name": "onesource",
+  "version": "1.0.0",
+  "description": "One approved source in, audience-ready assets out, every sentence traceable.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "atomize": "node scripts/atomize.mjs source/eliquis.spl.xml claims/claims.v1.json",
+    "assets": "node scripts/build-assets.mjs",
+    "test:guard": "node scripts/test-guard.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "fast-xml-parser": "^5.10.1",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.0.5",
+    "tailwindcss": "^4.3.3",
+    "vite": "^8.2.1"
+  },
+  "type": "module"
+}

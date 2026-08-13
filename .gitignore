@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.DS_Store
+
+# Secrets. Never commit.
+.env
+.env.local
+*.pem
+*.key
+
+# Generated
+outputs/*.json
+!outputs/.gitkeep

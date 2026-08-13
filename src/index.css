@@ -1,0 +1,20 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #1a1a1a;
+  --color-ember: #e9602a;
+  --color-ember-soft: #fdf0ea;
+  --color-rule: #e7e5e4;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
